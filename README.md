@@ -16,6 +16,6 @@ nếu tải lỗi. Gỡ chỉ xoá đúng tệp của Xưởng Nhỏ (cheat, mod
 
 | Game | Bản game cần | Ghi chú |
 |---|---|---|
-| Red Dead Redemption | 1.0.7 | phụ đề toàn game + thuyết minh 1 giọng; thẻ SD phải là **exFAT** (có tệp 8 GB) |
+| Red Dead Redemption | 1.0.7 | phụ đề toàn game + thuyết minh 1 giọng; 8,5 GB; thẻ FAT32 hay exFAT đều được (app tự chia tệp 8 GB) |
 
 Bạn tự chịu trách nhiệm khi dùng custom firmware. Xưởng Nhỏ không liên quan tới Nintendo hay nhà phát hành các game.
